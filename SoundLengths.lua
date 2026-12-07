@@ -4509,6 +4509,7 @@ SpeakStoneSoundLengths_Pack_WarlordsofDraenor = {
     ["38290_progress.ogg"] = 7.42,
     ["38293_completion.ogg"] = 2.40,
     ["38296_completion.ogg"] = 2.32,
+    ["38296_progress.ogg"] = 8.55,
     ["38299_completion.ogg"] = 7.00,
     ["38299_description.ogg"] = 13.50,
     ["38299_progress.ogg"] = 2.08,
